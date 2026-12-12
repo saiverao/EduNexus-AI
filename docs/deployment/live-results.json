@@ -1,0 +1,21 @@
+{
+  "url": "https://edunexus-ai-n7jd.onrender.com",
+  "checks": [
+    "HTTPS health endpoint returned 200 and status ok",
+    "Landing page, local static assets and ephemeral-data banner rendered",
+    "Public student registration and authenticated dashboard worked",
+    "Session cookie is Secure and HttpOnly",
+    "Academic record creation and scoped persistence worked",
+    "Admission offline guidance worked",
+    "Deployed trained-model inference worked",
+    "Top-five career matching worked",
+    "Learning roadmap generation worked",
+    "Interview questions, evaluation and saved score worked",
+    "DOCX upload, resume scoring and private PDF download worked",
+    "All ten student workspace pages and navigation loaded without errors",
+    "Live mobile viewport has no horizontal overflow",
+    "Temporary verification account and private test data deleted"
+  ],
+  "console_errors": [],
+  "status": "verified"
+}

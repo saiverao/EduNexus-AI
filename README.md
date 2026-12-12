@@ -156,7 +156,9 @@ The [professional PDF](docs/EduNexus_AI_Project_Report.pdf) contains the twelve 
 
 Use a Python-compatible host; GitHub Pages cannot run this Flask backend. `render.yaml`, `Dockerfile` and `scripts/serve.py` are included. Waitress runs with debug disabled. See [deployment instructions](docs/DEPLOYMENT.md).
 
-Deployment verification and live URL will be recorded in [deployment status](docs/DEPLOYMENT_STATUS.md) after a successful deployment. No live deployment is asserted by the configuration files alone.
+[Open the live EduNexus AI demo](https://edunexus-ai-n7jd.onrender.com) · [Deployment verification](docs/DEPLOYMENT_STATUS.md)
+
+Create a student account using fictional details. The first visit after inactivity may take a minute while Render starts the server. Development accounts exist only on your local machine.
 
 Render's free filesystem is ephemeral: SQLite accounts and histories may reset on restart or redeploy. The free deployment is for fictional demonstration data only. Durable institutional use needs persistent storage and backups. No paid infrastructure is required or provisioned by the local setup.
 
