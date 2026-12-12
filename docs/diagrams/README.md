@@ -1,3 +1,3 @@
-# Architecture diagrams
+# Diagrams
 
-Generated from the implemented architecture by `python -m scripts.build_docs`. PNG previews and vector PDF originals are included. Database relationships are summarized; authoritative field-level schema: `app/models.py`.
+static-architecture.png and static-workflow.png describe this version. Remaining diagrams document the original Python implementation for comparison.

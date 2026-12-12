@@ -10,7 +10,7 @@ const esc = (value) =>
       ],
   );
 const csrf = () => $('meta[name="csrf-token"]').content;
-const moduleName = document.body.dataset.module;
+const moduleName = document.body.dataset.module ? new URLSearchParams(location.search).get('page') || 'dashboard' : '';
 let catalog = [],
   profile = {},
   interview = null;
@@ -19,28 +19,6 @@ function toast(message) {
   el.textContent = message;
   el.classList.add("visible");
   setTimeout(() => el.classList.remove("visible"), 4500);
-}
-async function api(url, method = "GET", data) {
-  const options = { method, headers: { "X-CSRFToken": csrf() } };
-  if (data instanceof FormData) options.body = data;
-  else if (data !== undefined) {
-    options.headers["Content-Type"] = "application/json";
-    options.body = JSON.stringify(data);
-  }
-  const response = await fetch(url, options);
-  let result;
-  try {
-    result = await response.json();
-  } catch {
-    throw new Error(
-      response.status === 403
-        ? "You do not have access to this action."
-        : "The request could not be completed.",
-    );
-  }
-  if (!response.ok)
-    throw new Error(result.error || "The request could not be completed.");
-  return result;
 }
 function values(form) {
   return Object.fromEntries(new FormData(form));
@@ -72,7 +50,7 @@ function button(label = "Save changes") {
   return `<button class="button" type="submit">${label} <span>↗</span></button><p class="form-error" role="alert"></p>`;
 }
 function reportLink(module, id) {
-  return `<a class="report-link" href="/api/reports/${module}/${id}">Download PDF ↓</a>`;
+  return `<a class="report-link" href="#api/reports/${module}/${id}">Download PDF ↓</a>`;
 }
 function chips(items) {
   return `<div class="chips">${items.map((x) => `<span>${esc(x)}</span>`).join("")}</div>`;
@@ -168,7 +146,7 @@ async function loadDashboard() {
     ["Support signals", data.support, "Students with marks below 50", "◎"],
   ];
   $("#module-content").innerHTML =
-    `<section class="dashboard-banner"><div><span class="eyebrow">YOUR JOURNEY, YOUR PACE</span><h2>${role === "student" ? `Good to have you here, ${name}.` : "A clearer view of student progress."}</h2><p>${role === "student" ? "You don’t need to have it all figured out. Start with one skill, one insight, one next step." : "Review academic records, share feedback and help every student find their next step."}</p></div><a class="button" href="/${role === "student" ? "careers" : "students"}">${role === "student" ? "Explore your career matches" : "Open student workspace"} ↗</a></section><div class="stats">${stats.map((s) => `<div class="stat"><small>${s[0]}</small><i>${s[3]}</i><strong>${s[1]}</strong><span>${s[2]}</span></div>`).join("")}</div><div class="grid-two"><section class="panel"><div class="panel-title"><h2>Academic snapshot</h2><a href="/students">View records ↗</a></div>${data.records.length ? '<div class="chart-wrap"><canvas id="academic-chart" aria-label="Subject marks chart" role="img"></canvas></div>' : empty("Add academic records to see your progress.")}</section><section class="panel"><div class="panel-title"><h2>Your next move</h2><span class="badge">EXPLORE</span></div><div class="quick-grid">${[
+    `<section class="dashboard-banner"><div><span class="eyebrow">YOUR JOURNEY, YOUR PACE</span><h2>${role === "student" ? `Good to have you here, ${name}.` : "A clearer view of student progress."}</h2><p>${role === "student" ? "You don’t need to have it all figured out. Start with one skill, one insight, one next step." : "Review academic records, share feedback and help every student find their next step."}</p></div><a class="button" href="workspace.html?page=${role === "student" ? "careers" : "students"}">${role === "student" ? "Explore your career matches" : "Open student workspace"} ↗</a></section><div class="stats">${stats.map((s) => `<div class="stat"><small>${s[0]}</small><i>${s[3]}</i><strong>${s[1]}</strong><span>${s[2]}</span></div>`).join("")}</div><div class="grid-two"><section class="panel"><div class="panel-title"><h2>Academic snapshot</h2><a href="workspace.html?page=students">View records ↗</a></div>${data.records.length ? '<div class="chart-wrap"><canvas id="academic-chart" aria-label="Subject marks chart" role="img"></canvas></div>' : empty("Add academic records to see your progress.")}</section><section class="panel"><div class="panel-title"><h2>Your next move</h2><span class="badge">EXPLORE</span></div><div class="quick-grid">${[
       ["resume", "▧", "Strengthen your resume"],
       ["careers", "◎", "Discover career matches"],
       ["learning", "◇", "Build your roadmap"],
@@ -176,11 +154,11 @@ async function loadDashboard() {
     ]
       .map(
         (x) =>
-          `<a class="quick-link" href="/${x[0]}"><span class="mini-icon">${x[1]}</span>${x[2]}<b>↗</b></a>`,
+          `<a class="quick-link" href="workspace.html?page=${x[0]}"><span class="mini-icon">${x[1]}</span>${x[2]}<b>↗</b></a>`,
       )
       .join(
         "",
-      )}</div><div class="note">The best plan starts with you. Keep your <a href="/profile">profile</a> up to date for more relevant guidance.</div></section></div><div class="grid-equal"><section class="panel"><div class="panel-title"><h2>Recent activity</h2><span class="badge">YOUR JOURNEY</span></div>${data.activities.length ? data.activities.map((a) => `<div class="activity"><span></span><div>${esc(a.action)}<small>${new Date(a.date + "Z").toLocaleDateString()}</small></div></div>`).join("") : empty("Your first step is waiting. Explore a tool to get started.")}</section><section class="panel"><h2>A moment for your future</h2><p>Focus on the actions you can take today.</p>${data.notifications.map((n) => `<div class="note">${esc(n.message)}</div>`).join("")}<div class="result-card"><span class="badge success">A GOOD PLACE TO START</span><h3>Build something you can show.</h3><p>Choose a small project connected to your interests. Document the problem, your approach and what you learned.</p><a class="text-link" href="/learning">Create a learning plan ↗</a></div></section></div>`;
+      )}</div><div class="note">The best plan starts with you. Keep your <a href="workspace.html?page=profile">profile</a> up to date for more relevant guidance.</div></section></div><div class="grid-equal"><section class="panel"><div class="panel-title"><h2>Recent activity</h2><span class="badge">YOUR JOURNEY</span></div>${data.activities.length ? data.activities.map((a) => `<div class="activity"><span></span><div>${esc(a.action)}<small>${new Date(a.date + "Z").toLocaleDateString()}</small></div></div>`).join("") : empty("Your first step is waiting. Explore a tool to get started.")}</section><section class="panel"><h2>A moment for your future</h2><p>Focus on the actions you can take today.</p>${data.notifications.map((n) => `<div class="note">${esc(n.message)}</div>`).join("")}<div class="result-card"><span class="badge success">A GOOD PLACE TO START</span><h3>Build something you can show.</h3><p>Choose a small project connected to your interests. Document the problem, your approach and what you learned.</p><a class="text-link" href="workspace.html?page=learning">Create a learning plan ↗</a></div></section></div>`;
   if (data.records.length)
     chart(
       "academic-chart",
@@ -216,7 +194,7 @@ async function loadAdmissions() {
   $("#page-subtitle").textContent =
     "Explore possibilities, understand requirements and plan your next step.";
   $("#module-content").innerHTML =
-    `<div class="note">Demonstration catalog: all colleges, course thresholds and procedures below are sample records. Verify actual admissions with the official institution.</div><div class="grid-two"><section class="panel"><div class="panel-title"><h2>Your admission assistant</h2><span class="badge">GUIDANCE</span></div><div id="chat-log"></div><form method="post" id="admission-form"><div class="form-grid">${field("Qualification marks (%)", "marks", 75, "number", 'min="0" max="100" required')}${field("Your interests", "interests", "technology")}</div>${area("What would you like to know?", "question", "Which courses fit my interests and what documents do I need?", 'required maxlength="2000"')}<label class="check-label"><input type="checkbox" name="consent">Use optional Gemini assistance: send this question and the sample catalog to Google. Do not include personal records. Without consent or an available API key, guidance stays local.</label>${button("Ask assistant")}</form><details><summary>Frequently asked questions</summary><p>How do I apply? Follow the official prospectus and institutional application process.</p><p>Are scholarships guaranteed? No. Check the official provider’s criteria and deadlines.</p><p>Is meeting the sample threshold an admission offer? No. Real admission may include prerequisites, entrance tests and other selection criteria.</p></details></section><section class="panel"><h2>Explore sample courses</h2><div class="toolbar"><input id="course-search" aria-label="Search courses" placeholder="Search courses or colleges"><select id="course-filter" aria-label="Filter courses"><option value="">All fields</option><option>technology</option><option>data</option><option>design</option><option>mechanical</option></select></div><div id="course-list"></div></section></div>`;
+    `<div class="note">Demonstration catalog: all colleges, course thresholds and procedures below are sample records. Verify actual admissions with the official institution.</div><div class="grid-two"><section class="panel"><div class="panel-title"><h2>Your admission assistant</h2><span class="badge">GUIDANCE</span></div><div id="chat-log"></div><form method="post" id="admission-form"><div class="form-grid">${field("Qualification marks (%)", "marks", 75, "number", 'min="0" max="100" required')}${field("Your interests", "interests", "technology")}</div>${area("What would you like to know?", "question", "Which courses fit my interests and what documents do I need?", 'required maxlength="2000"')}<p>Local knowledge matching</p>${button("Ask assistant")}</form><details><summary>Frequently asked questions</summary><p>How do I apply? Follow the official prospectus and institutional application process.</p><p>Are scholarships guaranteed? No. Check the official provider’s criteria and deadlines.</p><p>Is meeting the sample threshold an admission offer? No. Real admission may include prerequisites, entrance tests and other selection criteria.</p></details></section><section class="panel"><h2>Explore sample courses</h2><div class="toolbar"><input id="course-search" aria-label="Search courses" placeholder="Search courses or colleges"><select id="course-filter" aria-label="Filter courses"><option value="">All fields</option><option>technology</option><option>data</option><option>design</option><option>mechanical</option></select></div><div id="course-list"></div></section></div>`;
   const renderCourses = () => {
     $("#course-list").innerHTML =
       courses.courses
@@ -245,7 +223,7 @@ async function loadAdmissions() {
     .map(renderChat)
     .join("");
   bindForm("#admission-form", async (data, form) => {
-    data.consent = form.elements.consent.checked;
+
     const result = await api("/api/admissions", "POST", data);
     $("#chat-log").insertAdjacentHTML("beforeend", renderChat(result));
     toast("Guidance ready.");
@@ -289,7 +267,7 @@ async function openRecords(student) {
   const recordForm = (r) =>
     `<div class="form-grid">${field("Subject", "subject", r?.subject || "", "text", 'required maxlength="100"')}${field("Semester", "semester", r?.semester || student.semester, "number", 'min="1" max="12" required')}${["marks", "internal", "attendance", "assignments"].map((k) => field({ marks: "Examination marks (%)", internal: "Internal marks (%)", attendance: "Attendance (%)", assignments: "Assignment completion (%)" }[k], k, r?.[k] ?? 80, "number", 'min="0" max="100" step="0.1" required')).join("")}${area("Teacher feedback / academic notes", "feedback", r?.feedback || "")}</div>${button(r ? "Update record" : "Add academic record")}`;
   $("#records-area").innerHTML =
-    `<div class="section-label">${esc(student.name)} / ${esc(student.student_code)}</div><div class="toolbar"><a class="button secondary small" href="/api/students/${student.id}/export">Export CSV ↓</a>${reportLink("academic", student.id)}</div><div class="table-wrap"><table><thead><tr><th>SUBJECT</th><th>SEM</th><th>MARKS</th><th>ATTENDANCE</th><th>ASSIGNMENTS</th><th>FEEDBACK</th><th>ACTIONS</th></tr></thead><tbody>${result.records.map((r) => `<tr><td>${esc(r.subject)}</td><td>${r.semester}</td><td><span class="badge ${r.marks >= 50 ? "success" : "warning"}">${r.marks}%</span></td><td>${r.attendance}%</td><td>${r.assignments}%</td><td>${esc(r.feedback)}</td><td><button class="plain edit-record" data-id="${r.id}">Edit</button><button class="plain delete-record" data-id="${r.id}">Delete</button></td></tr>`).join("")}</tbody></table></div><details id="record-editor"><summary>Add or edit academic record</summary><form method="post" id="record-form">${recordForm()}</form></details><details><summary>Import academic CSV</summary><p class="notice">Headers: subject,semester,marks,internal,attendance,assignments,feedback. Imports are atomic; maximum 500 rows.</p><form method="post" id="import-form">${field("CSV file", "file", "", "file", 'accept=".csv" required')}${button("Import CSV")}</form></details><details><summary>Update student profile${document.body.dataset.role === "admin" ? " and assign teacher" : ""}</summary><form method="post" id="student-edit"><div class="form-grid">${field("Name", "name", student.name)}${field("Course", "course", student.course)}${field("Semester", "semester", student.semester, "number", 'min="1" max="12"')}${document.body.dataset.role === "admin" ? field("Teacher account ID", "teacher_id", student.teacher_id || "", "number", 'min="1"') : ""}</div>${button()}</form></details>`;
+    `<div class="section-label">${esc(student.name)} / ${esc(student.student_code)}</div><div class="toolbar"><a class="button secondary small" href="#api/students/${student.id}/export">Export CSV ↓</a>${reportLink("academic", student.id)}</div><div class="table-wrap"><table><thead><tr><th>SUBJECT</th><th>SEM</th><th>MARKS</th><th>ATTENDANCE</th><th>ASSIGNMENTS</th><th>FEEDBACK</th><th>ACTIONS</th></tr></thead><tbody>${result.records.map((r) => `<tr><td>${esc(r.subject)}</td><td>${r.semester}</td><td><span class="badge ${r.marks >= 50 ? "success" : "warning"}">${r.marks}%</span></td><td>${r.attendance}%</td><td>${r.assignments}%</td><td>${esc(r.feedback)}</td><td><button class="plain edit-record" data-id="${r.id}">Edit</button><button class="plain delete-record" data-id="${r.id}">Delete</button></td></tr>`).join("")}</tbody></table></div><details id="record-editor"><summary>Add or edit academic record</summary><form method="post" id="record-form">${recordForm()}</form></details><details><summary>Import academic CSV</summary><p class="notice">Headers: subject,semester,marks,internal,attendance,assignments,feedback. Imports are atomic; maximum 500 rows.</p><form method="post" id="import-form">${field("CSV file", "file", "", "file", 'accept=".csv" required')}${button("Import CSV")}</form></details><details><summary>Update student profile${document.body.dataset.role === "admin" ? " and assign teacher" : ""}</summary><form method="post" id="student-edit"><div class="form-grid">${field("Name", "name", student.name)}${field("Course", "course", student.course)}${field("Semester", "semester", student.semester, "number", 'min="1" max="12"')}${document.body.dataset.role === "admin" ? field("Teacher account ID", "teacher_id", student.teacher_id || "", "number", 'min="1"') : ""}</div>${button()}</form></details>`;
   let editing = null;
   bindForm("#record-form", async (data) => {
     await api(
@@ -457,7 +435,7 @@ async function loadResume() {
   });
 }
 function renderCareers(r) {
-  return `<p class="notice">${esc(r.method)}</p>${r.careers.map((c, i) => `<div class="result-card"><span class="badge">MATCH ${String(i + 1).padStart(2, "0")}</span><h3>${esc(c.title)}</h3><div class="score">${c.score}<small> / 100 compatibility</small></div><p>${esc(c.description)}</p><p>${esc(c.reason)}</p><strong>Skills you bring</strong>${chips(c.existing)}<strong>Skills to build</strong>${chips(c.missing)}<details><summary>All required skills and roadmap</summary>${chips(c.required)}<p>${esc(c.roadmap)}</p></details><div class="actions"><button class="button secondary save-career" data-career="${esc(c.title)}">Save career</button><a class="report-link" href="${esc(c.resource)}" target="_blank" rel="noopener">Explore learning resource ↗</a><a class="report-link" href="/learning">Build roadmap ↗</a></div></div>`).join("")}<div class="actions">${reportLink("careers", r.id)}${historyDelete("careers", r.id)}</div>`;
+  return `<p class="notice">${esc(r.method)}</p>${r.careers.map((c, i) => `<div class="result-card"><span class="badge">MATCH ${String(i + 1).padStart(2, "0")}</span><h3>${esc(c.title)}</h3><div class="score">${c.score}<small> / 100 compatibility</small></div><p>${esc(c.description)}</p><p>${esc(c.reason)}</p><strong>Skills you bring</strong>${chips(c.existing)}<strong>Skills to build</strong>${chips(c.missing)}<details><summary>All required skills and roadmap</summary>${chips(c.required)}<p>${esc(c.roadmap)}</p></details><div class="actions"><button class="button secondary save-career" data-career="${esc(c.title)}">Save career</button><a class="report-link" href="${esc(c.resource)}" target="_blank" rel="noopener">Explore learning resource ↗</a><a class="report-link" href="workspace.html?page=learning">Build roadmap ↗</a></div></div>`).join("")}<div class="actions">${reportLink("careers", r.id)}${historyDelete("careers", r.id)}</div>`;
 }
 async function loadCareers() {
   $("#module-content").innerHTML =
@@ -661,7 +639,7 @@ document.addEventListener("click", async (event) => {
     try {
       await api(`/api/history/${del.dataset.kind}/${del.dataset.id}`, "DELETE");
       toast("Saved result deleted.");
-      await loaders[moduleName]();
+      await loaders[moduleName](); if(moduleName==="admin") storagePanel();
     } catch (e) {
       toast(e.message);
     }
@@ -756,11 +734,11 @@ async function initialize() {
       ]);
       profile = results[0].profile;
       catalog = results[1].careers;
-      await loaders[moduleName]();
+      await loaders[moduleName](); if(moduleName==="admin") storagePanel();
     } catch (e) {
       $("#module-content").innerHTML =
         `<div class="error-panel">${esc(e.message)} Refresh the page to retry.</div>`;
     }
   }
 }
-initialize();
+boot().then(initialize).catch(e=>toast(e.message));

@@ -1,0 +1,37 @@
+{
+  "browser": "Microsoft Edge / Playwright",
+  "checks": [
+    {
+      "test": "Registration and session refresh",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "CSV import",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "PDF.js extraction",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Backup, reset and restore",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Browser console and uncaught JavaScript errors",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    }
+  ],
+  "console_errors": [],
+  "screenshots": 16
+}

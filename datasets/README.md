@@ -1,3 +1,5 @@
+Training scripts and database instructions below refer to the python-backup branch. The static edition reads model.json directly.
+
 # Dataset register
 
 All included rows and catalogs are original demonstration material released under the repository MIT license. No real student records, resumes, institution offers, official deadlines, fees or scholarship entitlements are included.

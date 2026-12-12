@@ -1,3 +1,5 @@
+# Historical Python deployment only. This page does not verify GitHub Pages.
+
 # Deployment status
 
 [Live demonstration](https://edunexus-ai-n7jd.onrender.com) · [Health endpoint](https://edunexus-ai-n7jd.onrender.com/health)
