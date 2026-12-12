@@ -1,0 +1,2186 @@
+[
+  {
+    "role": "AI Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use python in a AI Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a AI Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring AI Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use python in a AI Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a AI Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring AI Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use python in a AI Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a AI Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring AI Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "AI Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use python in a Machine Learning Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Machine Learning Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Machine Learning Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use python in a Machine Learning Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Machine Learning Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Machine Learning Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use python in a Machine Learning Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Machine Learning Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Machine Learning Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Machine Learning Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use python in a Data Scientist project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Data Scientist, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Data Scientist.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use python in a Data Scientist project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Data Scientist, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Data Scientist.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use python in a Data Scientist project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Data Scientist, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Data Scientist.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Data Scientist",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use sql in a Data Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "sql",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your sql approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Data Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Data Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use sql in a Data Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "sql",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your sql approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Data Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Data Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use sql in a Data Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "sql",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your sql approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Data Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Data Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Data Analyst",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Software Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use python in a Software Developer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Software Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Software Developer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Software Developer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Software Developer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Software Developer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Software Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use python in a Software Developer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Software Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Software Developer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Software Developer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Software Developer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Software Developer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Software Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use python in a Software Developer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Software Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Software Developer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Software Developer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Software Developer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Software Developer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use javascript in a Full Stack Developer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "javascript",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your javascript approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Full Stack Developer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Full Stack Developer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use javascript in a Full Stack Developer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "javascript",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your javascript approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Full Stack Developer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Full Stack Developer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use javascript in a Full Stack Developer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "javascript",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your javascript approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Full Stack Developer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Full Stack Developer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Full Stack Developer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use networking in a Cybersecurity Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "networking",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your networking approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Cybersecurity Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Cybersecurity Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use networking in a Cybersecurity Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "networking",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your networking approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Cybersecurity Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Cybersecurity Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use networking in a Cybersecurity Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "networking",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your networking approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Cybersecurity Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Cybersecurity Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Cybersecurity Analyst",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use linux in a Cloud Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "linux",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your linux approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Cloud Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Cloud Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use linux in a Cloud Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "linux",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your linux approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Cloud Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Cloud Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use linux in a Cloud Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "linux",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your linux approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Cloud Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Cloud Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Cloud Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use python in a Robotics Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Robotics Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Robotics Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use python in a Robotics Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Robotics Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Robotics Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use python in a Robotics Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "python",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your python approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Robotics Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Robotics Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Robotics Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use cad in a Mechanical Design Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "cad",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your cad approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Mechanical Design Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Mechanical Design Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use cad in a Mechanical Design Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "cad",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your cad approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Mechanical Design Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Mechanical Design Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use cad in a Mechanical Design Engineer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "cad",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your cad approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Mechanical Design Engineer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Mechanical Design Engineer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Mechanical Design Engineer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use design in a UI/UX Designer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "design",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your design approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a UI/UX Designer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring UI/UX Designer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use design in a UI/UX Designer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "design",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your design approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a UI/UX Designer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring UI/UX Designer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use design in a UI/UX Designer project? Explain your approach and how you would test it.",
+    "keywords": [
+      "design",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your design approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a UI/UX Designer, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring UI/UX Designer.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "UI/UX Designer",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use excel in a Business Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "excel",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your excel approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Business Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Business Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use excel in a Business Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "excel",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your excel approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Business Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Business Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use excel in a Business Analyst project? Explain your approach and how you would test it.",
+    "keywords": [
+      "excel",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your excel approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Business Analyst, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Business Analyst.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Business Analyst",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use communication in a Product Manager project? Explain your approach and how you would test it.",
+    "keywords": [
+      "communication",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your communication approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Product Manager, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Product Manager",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Product Manager.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Product Manager",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use communication in a Product Manager project? Explain your approach and how you would test it.",
+    "keywords": [
+      "communication",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your communication approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Product Manager, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Product Manager",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Product Manager.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Product Manager",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use communication in a Product Manager project? Explain your approach and how you would test it.",
+    "keywords": [
+      "communication",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your communication approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Product Manager",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Product Manager, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Product Manager",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Product Manager.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Product Manager",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "How would you use seo in a Digital Marketing Specialist project? Explain your approach and how you would test it.",
+    "keywords": [
+      "seo",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your seo approach, validate inputs, test edge cases, and measure the result. For beginner level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "technical",
+    "difficulty": "beginner",
+    "question": "For a Digital Marketing Specialist, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Digital Marketing Specialist.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "HR",
+    "difficulty": "beginner",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "How would you use seo in a Digital Marketing Specialist project? Explain your approach and how you would test it.",
+    "keywords": [
+      "seo",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your seo approach, validate inputs, test edge cases, and measure the result. For intermediate level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "technical",
+    "difficulty": "intermediate",
+    "question": "For a Digital Marketing Specialist, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Digital Marketing Specialist.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "HR",
+    "difficulty": "intermediate",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "How would you use seo in a Digital Marketing Specialist project? Explain your approach and how you would test it.",
+    "keywords": [
+      "seo",
+      "test",
+      "data",
+      "result"
+    ],
+    "suggested": "Define a concrete problem, explain your seo approach, validate inputs, test edge cases, and measure the result. For advanced level, discuss relevant trade-offs and limitations."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "technical",
+    "difficulty": "advanced",
+    "question": "For a Digital Marketing Specialist, how would you diagnose a failed project and improve reliability?",
+    "keywords": [
+      "measure",
+      "test",
+      "error",
+      "monitor"
+    ],
+    "suggested": "Reproduce the error, measure the baseline, isolate the cause, test a fix, and monitor results. Explain a trade-off and a concrete example."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "Describe a time you worked with a team to solve a difficult problem as an aspiring Digital Marketing Specialist.",
+    "keywords": [
+      "situation",
+      "task",
+      "action",
+      "result"
+    ],
+    "suggested": "Use STAR: describe the situation and your task, the action you personally took, and a measurable result. Explain what you learned."
+  },
+  {
+    "role": "Digital Marketing Specialist",
+    "type": "HR",
+    "difficulty": "advanced",
+    "question": "How would you handle conflicting priorities and feedback?",
+    "keywords": [
+      "priority",
+      "communicate",
+      "feedback",
+      "result"
+    ],
+    "suggested": "Clarify priority and impact, communicate constraints, invite feedback, agree on a plan, and review the result."
+  }
+]

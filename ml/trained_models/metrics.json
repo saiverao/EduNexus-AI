@@ -1,0 +1,54 @@
+{
+  "dataset": "Synthetic educational demonstration; not validated on real students",
+  "seed": 42,
+  "records": 1600,
+  "split": {
+    "train": 960,
+    "validation": 320,
+    "test": 320
+  },
+  "features": [
+    "previous_marks",
+    "attendance",
+    "study_hours",
+    "assignments",
+    "internal",
+    "prior_performance"
+  ],
+  "selection": "Lowest validation RMSE; refit on train + validation",
+  "selected_model": "Linear Regression",
+  "validation": {
+    "Linear Regression": {
+      "MAE": 3.8206,
+      "RMSE": 4.821,
+      "R2": 0.8428
+    },
+    "Random Forest": {
+      "MAE": 4.9383,
+      "RMSE": 6.0318,
+      "R2": 0.7539
+    },
+    "Decision Tree": {
+      "MAE": 6.4205,
+      "RMSE": 8.003,
+      "R2": 0.5668
+    }
+  },
+  "test": {
+    "Linear Regression": {
+      "MAE": 4.2117,
+      "RMSE": 5.2699,
+      "R2": 0.7877
+    },
+    "Random Forest": {
+      "MAE": 4.6616,
+      "RMSE": 5.7944,
+      "R2": 0.7434
+    },
+    "Decision Tree": {
+      "MAE": 5.9466,
+      "RMSE": 7.4254,
+      "R2": 0.5786
+    }
+  }
+}

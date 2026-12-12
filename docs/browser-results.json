@@ -1,0 +1,139 @@
+{
+  "browser": "Microsoft Edge / Playwright",
+  "checks": [
+    {
+      "test": "Landing page and navigation",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Authentication pages",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Student sign in and dashboard",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Profile update",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Admission chat, sample guidance and saved history",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Admission course search",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Academic create, edit and delete",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Academic CSV download",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "ML prediction and Chart.js rendering",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "DOCX upload and private resume analysis",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Resume analysis PDF download",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Career recommendations and saving preference",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Roadmap generation and persistent completion tracking",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Interview creation, answer evaluation and session score",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Interview retry",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Progress analytics",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Dark and light themes",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Mobile 390px, tablet 768px and desktop 1440px responsiveness",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Teacher assigned-student access",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Administrator account and catalog dashboard",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Secure logout",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    },
+    {
+      "test": "Browser console and uncaught JavaScript errors",
+      "expected": "Workflow completes without browser errors",
+      "actual": "Passed",
+      "status": "PASS"
+    }
+  ],
+  "console_errors": [],
+  "screenshots": 16
+}

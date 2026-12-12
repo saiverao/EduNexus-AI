@@ -1,0 +1,34 @@
+[
+  {
+    "name": "B.Tech Computer Science",
+    "college": "Example Institute of Technology",
+    "field": "technology",
+    "minimum_marks": 60,
+    "description": "Programming, algorithms and computing systems",
+    "sample": true
+  },
+  {
+    "name": "B.Sc Data Science",
+    "college": "Example Science College",
+    "field": "data",
+    "minimum_marks": 55,
+    "description": "Statistics, Python and applied analytics",
+    "sample": true
+  },
+  {
+    "name": "B.Des Interaction Design",
+    "college": "Example Design School",
+    "field": "design",
+    "minimum_marks": 50,
+    "description": "Human-centered research and interface design",
+    "sample": true
+  },
+  {
+    "name": "B.Tech Mechanical Engineering",
+    "college": "Example Engineering College",
+    "field": "mechanical",
+    "minimum_marks": 60,
+    "description": "Mechanics, CAD and manufacturing",
+    "sample": true
+  }
+]

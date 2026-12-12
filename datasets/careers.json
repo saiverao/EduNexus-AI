@@ -1,0 +1,86 @@
+[
+  {
+    "title": "AI Engineer",
+    "skills": "python,machine learning,deep learning,communication",
+    "description": "Build intelligent applications and language systems",
+    "resource": "https://www.kaggle.com/learn"
+  },
+  {
+    "title": "Machine Learning Engineer",
+    "skills": "python,machine learning,statistics,docker",
+    "description": "Deploy predictive models and reliable data pipelines",
+    "resource": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "title": "Data Scientist",
+    "skills": "python,statistics,sql,machine learning",
+    "description": "Investigate data and design experiments",
+    "resource": "https://www.kaggle.com/learn"
+  },
+  {
+    "title": "Data Analyst",
+    "skills": "sql,excel,statistics,communication",
+    "description": "Explain business trends through analytics",
+    "resource": "https://www.kaggle.com/learn"
+  },
+  {
+    "title": "Software Developer",
+    "skills": "python,algorithms,git,testing",
+    "description": "Build dependable software and solve problems",
+    "resource": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "title": "Full Stack Developer",
+    "skills": "javascript,html,css,sql,python",
+    "description": "Build accessible web applications",
+    "resource": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  },
+  {
+    "title": "Cybersecurity Analyst",
+    "skills": "networking,linux,security,python",
+    "description": "Investigate threats and secure systems",
+    "resource": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "title": "Cloud Engineer",
+    "skills": "linux,networking,docker,python",
+    "description": "Operate scalable cloud infrastructure",
+    "resource": "https://kubernetes.io/docs/tutorials/"
+  },
+  {
+    "title": "Robotics Engineer",
+    "skills": "python,c++,robotics,mathematics",
+    "description": "Design sensing and control systems",
+    "resource": "https://docs.ros.org/"
+  },
+  {
+    "title": "Mechanical Design Engineer",
+    "skills": "cad,mechanics,mathematics,communication",
+    "description": "Design mechanical components and evaluate prototypes",
+    "resource": "https://ocw.mit.edu/"
+  },
+  {
+    "title": "UI/UX Designer",
+    "skills": "design,research,figma,communication",
+    "description": "Research user needs and design accessible experiences",
+    "resource": "https://www.w3.org/WAI/tutorials/"
+  },
+  {
+    "title": "Business Analyst",
+    "skills": "excel,sql,communication,research",
+    "description": "Translate business needs into measurable requirements",
+    "resource": "https://www.khanacademy.org/economics-finance-domain"
+  },
+  {
+    "title": "Product Manager",
+    "skills": "communication,research,leadership,analytics",
+    "description": "Prioritize outcomes and coordinate product teams",
+    "resource": "https://www.atlassian.com/agile/product-management"
+  },
+  {
+    "title": "Digital Marketing Specialist",
+    "skills": "seo,analytics,writing,communication",
+    "description": "Plan campaigns and measure audience engagement",
+    "resource": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  }
+]

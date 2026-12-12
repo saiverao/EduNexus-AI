@@ -1,0 +1,58 @@
+[
+  {
+    "career": "AI Engineer",
+    "url": "https://www.kaggle.com/learn"
+  },
+  {
+    "career": "Machine Learning Engineer",
+    "url": "https://scikit-learn.org/stable/user_guide.html"
+  },
+  {
+    "career": "Data Scientist",
+    "url": "https://www.kaggle.com/learn"
+  },
+  {
+    "career": "Data Analyst",
+    "url": "https://www.kaggle.com/learn"
+  },
+  {
+    "career": "Software Developer",
+    "url": "https://docs.python.org/3/tutorial/"
+  },
+  {
+    "career": "Full Stack Developer",
+    "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development"
+  },
+  {
+    "career": "Cybersecurity Analyst",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/"
+  },
+  {
+    "career": "Cloud Engineer",
+    "url": "https://kubernetes.io/docs/tutorials/"
+  },
+  {
+    "career": "Robotics Engineer",
+    "url": "https://docs.ros.org/"
+  },
+  {
+    "career": "Mechanical Design Engineer",
+    "url": "https://ocw.mit.edu/"
+  },
+  {
+    "career": "UI/UX Designer",
+    "url": "https://www.w3.org/WAI/tutorials/"
+  },
+  {
+    "career": "Business Analyst",
+    "url": "https://www.khanacademy.org/economics-finance-domain"
+  },
+  {
+    "career": "Product Manager",
+    "url": "https://www.atlassian.com/agile/product-management"
+  },
+  {
+    "career": "Digital Marketing Specialist",
+    "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+  }
+]
