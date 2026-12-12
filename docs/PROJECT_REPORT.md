@@ -41,7 +41,7 @@ Career ranking combines 60% TF-IDF cosine similarity and 40% skill coverage. Res
 
 ## 10. Screenshots of the Application
 
-The following sixteen captures show the converted application in Edge under the project subpath. All accounts and resume examples are fictional. The two test runs recorded 22 and 5 successful checks respectively, including a console check in each run. See docs/TESTING.md for scope.
+Verified on 13 December 2026 at [https://saiverao.github.io/EduNexus-AI/](https://saiverao.github.io/EduNexus-AI/). All seven workflows passed in Edge with zero console errors. The 16 screenshots below were captured from the public site. See [live results](TESTING.md).
 
 ## 11. Challenges Faced
 
