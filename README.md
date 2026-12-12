@@ -1,5 +1,7 @@
 # EduNexus AI | Static edition
 
+**[Launch EduNexus AI on GitHub Pages](https://saiverao.github.io/EduNexus-AI/)** · [Live verification results](docs/TESTING.md)
+
 Seven education and career tools powered by HTML, CSS and vanilla JavaScript. No build, backend, package installation or API key is required.
 
 ![Student workspace](docs/screenshots/04-student-dashboard.png)
@@ -34,7 +36,7 @@ The [export](datasets/model.json) retains the original linear regression coeffic
 
 The Python release remains on [python-backup](https://github.com/saiverao/EduNexus-AI/tree/python-backup). The conversion replaces Flask sessions, SQLite, Joblib inference and server reports with tab sessions, local browser data, JSON coefficients and jsPDF. The original Render site is separate.
 
-After branch approval, in GitHub Settings → Pages choose Deploy from a branch, the approved branch and / (root). Save and check the Pages deployment before sharing https://saiverao.github.io/EduNexus-AI/. This address is unverified. The empty .nojekyll file permits direct static publishing.
+GitHub Pages publishes the root of `main`. The empty .nojekyll file permits direct static publishing. All seven modules passed live browser verification on 13 December 2026. No installation or terminal commands are needed. Use fictional data and the demonstration accounts above.
 
 [Report](docs/EduNexus_AI_Project_Report.pdf) · [Editable report](docs/PROJECT_REPORT.md) · [Tests](docs/TESTING.md) · [Screenshots](docs/screenshots) · [Dataset provenance](datasets/README.md) · [Credits](docs/THIRD_PARTY.md)
 

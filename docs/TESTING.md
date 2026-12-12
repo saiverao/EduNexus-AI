@@ -1,4 +1,20 @@
-# Static browser verification | 13 December 2026
+# Live GitHub Pages verification | 13 December 2026
+
+The [published application](https://saiverao.github.io/EduNexus-AI/) passed the following JavaScript-driven Edge checks in a fresh session using the public HTTPS site and actual sidebar links.
+
+| Module | Passed live check |
+|---|---|
+| Admissions | Submitted a question and received labeled sample guidance |
+| Student management | Added a subject and downloaded an academic PDF |
+| Prediction | Generated a score and verified six Chart.js values |
+| Resume | Uploaded a synthetic PDF, detected Python and downloaded the analysis |
+| Careers | Received five results and saved a career preference |
+| Learning | Checked a task, confirmed it after reload and downloaded a roadmap |
+| Interviews | Submitted a typed answer, received a score and downloaded the report |
+
+All four downloads contained PDF signatures. Logout, teacher roster access, administrator controls and the 390-pixel admin viewport passed. No console errors or uncaught exceptions were recorded. DOCX, CSV and backup restoration were tested locally.
+
+## Earlier local static checks
 
 Microsoft Edge with Playwright, static files served through request interception at /EduNexus-AI/. Two independent sessions, including a repeated console check. No production Pages deployment was tested.
 
