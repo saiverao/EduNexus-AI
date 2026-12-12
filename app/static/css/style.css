@@ -1,4 +1,4 @@
-@import url("/static/css/workspace.css");
+@import url("workspace.css");
 :root {
   --bg: #f5f7fb;
   --panel: #fff;

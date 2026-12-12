@@ -1,0 +1,73 @@
+{
+  "metrics": {
+    "dataset": "Synthetic educational demonstration; not validated on real students",
+    "seed": 42,
+    "records": 1600,
+    "split": {
+      "train": 960,
+      "validation": 320,
+      "test": 320
+    },
+    "features": [
+      "previous_marks",
+      "attendance",
+      "study_hours",
+      "assignments",
+      "internal",
+      "prior_performance"
+    ],
+    "selection": "Lowest validation RMSE; refit on train + validation",
+    "selected_model": "Linear Regression",
+    "validation": {
+      "Linear Regression": {
+        "MAE": 3.8206,
+        "RMSE": 4.821,
+        "R2": 0.8428
+      },
+      "Random Forest": {
+        "MAE": 4.9383,
+        "RMSE": 6.0318,
+        "R2": 0.7539
+      },
+      "Decision Tree": {
+        "MAE": 6.4205,
+        "RMSE": 8.003,
+        "R2": 0.5668
+      }
+    },
+    "test": {
+      "Linear Regression": {
+        "MAE": 4.2117,
+        "RMSE": 5.2699,
+        "R2": 0.7877
+      },
+      "Random Forest": {
+        "MAE": 4.6616,
+        "RMSE": 5.7944,
+        "R2": 0.7434
+      },
+      "Decision Tree": {
+        "MAE": 5.9466,
+        "RMSE": 7.4254,
+        "R2": 0.5786
+      }
+    }
+  },
+  "weights": [
+    0.29573790394222405,
+    0.16115523101690504,
+    2.1455699195873024,
+    0.12395011757392668,
+    0.19706606349737918,
+    0.13533155232780908
+  ],
+  "bias": -0.8913347147330626,
+  "medians": [
+    62.67541376074235,
+    62.62735767485182,
+    4.049565189594947,
+    61.475478921673755,
+    64.22346425857474,
+    63.71400021908514
+  ]
+}
