@@ -13,3 +13,7 @@ Merged javascript-version at d517338 into main as 19c275a. Preserved python-back
 ## Student success release · 13 December 2026
 
 Added a tab-scoped judge demo, five-signal readiness dashboard, median-based model contributions, resume keyword coverage with targeted practice, and weekly roadmap navigation. Local Edge checks passed all seven workflows, dashboard and admin mobile layouts, role navigation and four PDF signatures. Verified that demo use left the normal local dataset unchanged.
+
+## Live acceptance and submission refresh · 13 December 2026
+
+Verified b9287c9 on GitHub Pages in Edge. All seven modules and the five enhancements passed, including a custom job gap check. Refreshed the 16 documentation views and eight submission captures. Both reports contain the 12 required headings. The 17-page submission PDF is 982,516 bytes.

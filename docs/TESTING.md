@@ -14,6 +14,12 @@ The [published application](https://saiverao.github.io/EduNexus-AI/) passed the 
 
 All four downloads contained PDF signatures. Logout, teacher roster access, administrator controls and the 390-pixel admin viewport passed. No console errors or uncaught exceptions were recorded. DOCX, CSV and backup restoration were tested locally.
 
+## Student success release b9287c9
+
+The full live workflow above passed again in Edge. Judge mode displayed all five signals and left existing LocalStorage account data unchanged after exit. The student dashboard fit a 390-pixel viewport after chart resizing. Six displayed contributions plus the baseline reconciled to 79.5 marks within 0.1 mark.
+
+A fictional resume matched two of four job keywords. The generated plan covered Docker and Linux. The career link carried the selected role into the planner. Week 2 navigation, weekly task counts and progress after reload passed.
+
 ## Earlier local static checks
 
 Microsoft Edge with Playwright, static files served through request interception at /EduNexus-AI/. Two independent sessions, including a repeated console check. No production Pages deployment was tested.
