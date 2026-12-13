@@ -323,7 +323,7 @@ async function openRecords(student) {
   });
 }
 function renderPrediction(r) {
-  return `<div class="result-card"><span class="badge">${esc(r.method)}</span><h3>Estimated academic performance</h3><div class="score">${r.marks}<small> / 100</small></div><p>${esc(r.disclaimer)}</p><ul>${r.recommendations.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><small>Model: ${esc(r.model)} · Synthetic holdout MAE: ${r.evaluation.MAE}</small><div class="chips">${Object.entries(
+  return `<div class="result-card"><span class="badge">${esc(r.method)}</span><h3>Estimated academic performance</h3><div class="score">${r.marks}<small> / 100</small></div>${explain(r)}<p>${esc(r.disclaimer)}</p><ul>${r.recommendations.map((x) => `<li>${esc(x)}</li>`).join("")}</ul><small>Model: ${esc(r.model)} · Synthetic holdout MAE: ${r.evaluation.MAE}</small><div class="chips">${Object.entries(
     r.factors,
   )
     .map(([k, v]) => `<span>${esc(k.replaceAll("_", " "))}: ${v}</span>`)
@@ -410,7 +410,7 @@ async function loadPerformance() {
   });
 }
 function renderResume(r) {
-  return `<div class="result-card"><span class="badge">RESUME READINESS</span><h3>Your resume, at a glance</h3><div class="score">${r.score}<small> / 100</small></div><p>${esc(r.method)}</p><div class="note">${esc(r.formula)}</div><h3>Identified skills</h3>${chips(r.skills)}<h3>Skills to demonstrate</h3>${chips(r.missing)}<h3>Completeness</h3>${chips(Object.entries(r.sections).map(([k, v]) => (v ? "✓ " : "○ ") + k))}${Object.entries(
+  return `<div class="result-card"><span class="badge">RESUME READINESS</span><h3>Your resume, at a glance</h3><div class="score">${r.score}<small> / 100</small></div><p>${esc(r.method)}</p>${gapPanel(r)}<div class="note">${esc(r.formula)}</div><h3>Identified skills</h3>${chips(r.skills)}<h3>Skills to demonstrate</h3>${chips(r.missing)}<h3>Completeness</h3>${chips(Object.entries(r.sections).map(([k, v]) => (v ? "✓ " : "○ ") + k))}${Object.entries(
     r.excerpts,
   )
     .map(
@@ -435,7 +435,7 @@ async function loadResume() {
   });
 }
 function renderCareers(r) {
-  return `<p class="notice">${esc(r.method)}</p>${r.careers.map((c, i) => `<div class="result-card"><span class="badge">MATCH ${String(i + 1).padStart(2, "0")}</span><h3>${esc(c.title)}</h3><div class="score">${c.score}<small> / 100 compatibility</small></div><p>${esc(c.description)}</p><p>${esc(c.reason)}</p><strong>Skills you bring</strong>${chips(c.existing)}<strong>Skills to build</strong>${chips(c.missing)}<details><summary>All required skills and roadmap</summary>${chips(c.required)}<p>${esc(c.roadmap)}</p></details><div class="actions"><button class="button secondary save-career" data-career="${esc(c.title)}">Save career</button><a class="report-link" href="${esc(c.resource)}" target="_blank" rel="noopener">Explore learning resource ↗</a><a class="report-link" href="workspace.html?page=learning">Build roadmap ↗</a></div></div>`).join("")}<div class="actions">${reportLink("careers", r.id)}${historyDelete("careers", r.id)}</div>`;
+  return `<p class="notice">${esc(r.method)}</p>${r.careers.map((c, i) => `<div class="result-card"><span class="badge">MATCH ${String(i + 1).padStart(2, "0")}</span><h3>${esc(c.title)}</h3><div class="score">${c.score}<small> / 100 compatibility</small></div><p>${esc(c.description)}</p><p>${esc(c.reason)}</p><strong>Skills you bring</strong>${chips(c.existing)}<strong>Skills to build</strong>${chips(c.missing)}<details><summary>All required skills and roadmap</summary>${chips(c.required)}<p>${esc(c.roadmap)}</p></details><div class="actions"><button class="button secondary save-career" data-career="${esc(c.title)}">Save career</button><a class="report-link" href="${esc(c.resource)}" target="_blank" rel="noopener">Explore learning resource ↗</a><a class="report-link" href="workspace.html?page=learning&role=${encodeURIComponent(c.title)}">Build roadmap ↗</a></div></div>`).join("")}<div class="actions">${reportLink("careers", r.id)}${historyDelete("careers", r.id)}</div>`;
 }
 async function loadCareers() {
   $("#module-content").innerHTML =
@@ -451,11 +451,22 @@ async function loadCareers() {
   });
 }
 function renderPath(r) {
-  return `<div class="result-card"><span class="badge">${esc(r.level.toUpperCase())} ROADMAP</span><h3>${esc(r.career)}</h3><p>${r.weeks} weeks · ${r.hours} hours/week · about ${r.daily_hours} hours on each of 5 study days</p><p>${esc(r.method)}</p><progress max="${r.tasks.length || 1}" value="${r.tasks.filter((t) => t.done).length}" aria-label="Learning progress"></progress><small>${r.tasks.filter((t) => t.done).length} / ${r.tasks.length} tasks complete</small><p class="note">Milestone: ${esc(r.milestone)}</p><a class="report-link" href="${esc(r.resource)}" target="_blank" rel="noopener">Recommended free learning resource ↗</a>${r.tasks.map((t) => `<label class="task"><input type="checkbox" class="learning-task" data-id="${t.id}" ${t.done ? "checked" : ""}><span>${esc(t.title)}</span><small>W${t.week} · D${t.day}</small></label>`).join("")}<div class="actions">${reportLink("learning", r.id)}${historyDelete("learning", r.id)}</div></div>`;
+  return `<div class="result-card"><span class="badge">${esc(r.level.toUpperCase())} ROADMAP</span><h3>${esc(r.career)}</h3><p>${r.weeks} weeks · ${r.hours} hours/week · about ${r.daily_hours} hours on each of 5 study days</p><p>${esc(r.focus || r.method)}</p>${weekMap(r)}<progress max="${r.tasks.length || 1}" value="${r.tasks.filter((t) => t.done).length}" aria-label="Learning progress"></progress><small>${r.tasks.filter((t) => t.done).length} / ${r.tasks.length} tasks complete</small><p class="note">Milestone: ${esc(r.milestone)}</p><a class="report-link" href="${esc(r.resource)}" target="_blank" rel="noopener">Recommended free learning resource ↗</a>${r.tasks.map((t) => `<label class="task" ${t.day===1 ? 'id="week-'+t.week+'"' : ""}><input type="checkbox" class="learning-task" data-id="${t.id}" ${t.done ? "checked" : ""}><span>${esc(t.title)}</span><small>W${t.week} · D${t.day}</small></label>`).join("")}<div class="actions">${reportLink("learning", r.id)}${historyDelete("learning", r.id)}</div></div>`;
 }
 async function loadLearning() {
   $("#module-content").innerHTML =
     `<div class="grid-equal">${panel("A plan that fits your life", `<p>Set your direction and a realistic weekly commitment. Regenerating creates a new plan and preserves previous progress in history.</p><form method="post" id="learning-form">${careerSelect()}${field("Skills you already have", "skills", profile.skills || "")}${select("Experience level", "level", ["beginner", "intermediate", "advanced"])}${field("Available hours per week", "hours", 6, "number", 'min="1" max="40" required')}${button("Generate learning roadmap")}</form><details><summary>Saved roadmaps</summary><div id="path-history"></div></details>`)}<section class="panel"><h2>Your next steps</h2><div id="learning-result">${empty("Choose a career and start building momentum.")}</div></section></div>`;
+  const query = new URLSearchParams(location.search);
+  const resume = me.history.resume?.find(r => r.id === Number(query.get("resume")));
+  const target = resume?.career || query.get("role");
+  if (catalog.some(c=>c.title===target)) {
+    const form = $("#learning-form");
+    form.elements.career.value = target;
+    if (resume) {
+      form.elements.skills.value = resume.skills.join(", ");
+      form.insertAdjacentHTML("afterbegin", '<p class="notice">Practice gaps from '+esc(resume.target)+'. Changing career switches to role skills.</p>');
+    }
+  }
   const history = await api("/api/history/learning");
   if (history.history.length)
     $("#learning-result").innerHTML = renderPath(history.history[0]);
@@ -474,6 +485,7 @@ async function loadLearning() {
         ))),
   );
   bindForm("#learning-form", async (data) => {
+    if (resume && data.career === resume.career) data.resume = resume.id;
     $("#learning-result").innerHTML = renderPath(
       await api("/api/learning", "POST", data),
     );
@@ -639,7 +651,10 @@ document.addEventListener("click", async (event) => {
     try {
       await api(`/api/history/${del.dataset.kind}/${del.dataset.id}`, "DELETE");
       toast("Saved result deleted.");
-      await loaders[moduleName](); if(moduleName==="admin") storagePanel();
+      await loaders[moduleName]();
+      if (moduleName === "admin") storagePanel();
+      if (moduleName === "dashboard" && me.role === "student")
+        $(".stats").insertAdjacentHTML("beforebegin", successPanel());
     } catch (e) {
       toast(e.message);
     }
@@ -672,6 +687,9 @@ document.addEventListener("change", async (event) => {
       const progress = $("progress", card);
       progress.value = $$(".learning-task:checked", card).length;
       progress.nextElementSibling.textContent = `${progress.value} / ${progress.max} tasks complete`;
+      const week = Math.floor($$(".learning-task",card).indexOf(box)/5);
+      const count = $$(".learning-task",card).slice(week*5,week*5+5).filter(t=>t.checked).length;
+      $$(".weeks b",card)[week].textContent = count + "/5";
       toast("Progress saved.");
     } catch (e) {
       box.checked = !box.checked;
@@ -734,7 +752,10 @@ async function initialize() {
       ]);
       profile = results[0].profile;
       catalog = results[1].careers;
-      await loaders[moduleName](); if(moduleName==="admin") storagePanel();
+      await loaders[moduleName]();
+      if (moduleName === "admin") storagePanel();
+      if (moduleName === "dashboard" && me.role === "student")
+        $(".stats").insertAdjacentHTML("beforebegin", successPanel());
     } catch (e) {
       $("#module-content").innerHTML =
         `<div class="error-panel">${esc(e.message)} Refresh the page to retry.</div>`;

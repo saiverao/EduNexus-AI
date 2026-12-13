@@ -601,3 +601,19 @@ textarea:focus {
     gap: 20px;
   }
 }
+
+.success { margin: 18px 0; }
+.signals { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(135px,100%),1fr)); gap:10px; margin:14px 0 }
+.signals a,.weeks a,.insight { background:var(--soft); color:var(--ink); padding:14px; border-radius:14px }
+.signals a:hover,.weeks a:hover,.task:target { outline:2px solid var(--accent) }
+.signals strong { display:block; font-size:1.4rem; margin-top:6px }
+.signals progress,.insight progress { width:100%; accent-color:var(--accent) }
+.success details { margin:12px 0 }
+.insight { margin:14px 0 }
+.effect { display:flex; justify-content:space-between; text-transform:capitalize; padding:4px 0; border-bottom:1px solid var(--line) }
+.effect b,.weeks b { color:var(--accent); font-variant-numeric:tabular-nums }
+.weeks { display:flex; gap:8px; overflow-x:auto; padding:5px 3px 12px; max-width:100% }
+.weeks a { flex:none; font-size:.9rem }
+.weeks b { display:block }
+.task { scroll-margin-top:110px }
+.grid-equal > * { min-width:0 }

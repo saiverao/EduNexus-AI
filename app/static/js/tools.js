@@ -151,7 +151,8 @@ async function compute(k, d) {
     };
   }
   if (k === "learning") {
-    const topics = role.skills
+    const source = me?.history.resume?.find(r => r.id === Number(d.resume) && r.career === role.title);
+    const topics = (source?.required?.join(",") || role.skills)
       .split(",")
       .filter((x) => !matches(d.skills, [x]).length);
     if (!topics.length) topics.push("portfolio development");
@@ -188,6 +189,7 @@ async function compute(k, d) {
       tasks,
       daily_hours: hours / 5,
       resource: role.resource,
+      focus: source?.target,
       method: "Rule-based skill gap schedule",
       milestone:
         "Build a case study for this goal: " +
@@ -270,6 +272,9 @@ async function compute(k, d) {
     return {
       score: +score.toFixed(1),
       skills,
+      required,
+      career: role.title,
+      target: d.get("job").trim() ? "Job description" : role.title,
       missing,
       sections,
       excerpts,

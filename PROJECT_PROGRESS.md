@@ -9,3 +9,7 @@ All seven tools and three roles passed the static Edge workflow checks. Both bro
 ## Approved release · 13 December 2026
 
 Merged javascript-version at d517338 into main as 19c275a. Preserved python-backup at c0cd309. GitHub Pages built from main at the repository root. All seven modules passed live Edge verification at https://saiverao.github.io/EduNexus-AI/ with no console errors. See docs/TESTING.md for coverage and README.md for browser storage limitations.
+
+## Student success release · 13 December 2026
+
+Added a tab-scoped judge demo, five-signal readiness dashboard, median-based model contributions, resume keyword coverage with targeted practice, and weekly roadmap navigation. Local Edge checks passed all seven workflows, dashboard and admin mobile layouts, role navigation and four PDF signatures. Verified that demo use left the normal local dataset unchanged.

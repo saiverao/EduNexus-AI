@@ -5,7 +5,18 @@ const key = "edu.static.1",
     throw Error(m);
   };
 let state, me;
-const save = () => localStorage.setItem(key, JSON.stringify(state));
+const tourStart = location.hash === "#judge" && document.body.dataset.module;
+if (tourStart) {
+  sessionStorage.touring = "yes";
+  sessionStorage.removeItem(key);
+  history.replaceState(null, "", location.pathname + location.search);
+} else if (!document.body.dataset.module) {
+  delete sessionStorage.touring;
+  sessionStorage.removeItem(key);
+}
+const touring = !!sessionStorage.touring;
+const dataStore = touring ? sessionStorage : localStorage;
+const save = () => dataStore.setItem(key, JSON.stringify(state));
 const num = (v, max = 100, min = 0) =>
   String(v ?? "").trim() && Number.isFinite(+v) && +v >= min && +v <= max
     ? +v
@@ -79,7 +90,7 @@ async function boot() {
         (dbData[n] = await (await fetch("datasets/" + n + ".json")).json()),
     ),
   );
-  if (!localStorage.getItem(key)) {
+  if (!dataStore.getItem(key)) {
     state = {
       counter: 0,
       users: [],
@@ -122,6 +133,10 @@ async function boot() {
         }),
       ),
     });
+    if (touring) {
+      pdfjsLib.GlobalWorkerOptions.workerSrc = "app/static/vendor/worker.js";
+      await seedTour(state.users[2]);
+    }
     save();
   }
   refresh();
@@ -133,6 +148,11 @@ async function boot() {
   ) {
     location.replace("login.html");
     fail("Sign in to continue.");
+  }
+  if (touring) {
+    document.querySelector("#logout").textContent = "Exit judge demo";
+    document.querySelector(".workspace-main").insertAdjacentHTML("afterbegin",
+      '<div class="notice">Judge demo · Fictional student · Changes last until you exit.</div>');
   }
   document.body.dataset.role = me.role;
   document.querySelector(".page-heading h1").textContent =
@@ -150,7 +170,7 @@ async function boot() {
     a.classList.toggle("active", a.search === "?page=" + moduleName);
     if (a.search === "?page=admin" && me.role !== "admin") a.remove();
   });
-  document
+  if (!touring) document
     .querySelector(".workspace-main")
     .insertAdjacentHTML(
       "afterbegin",
@@ -159,8 +179,8 @@ async function boot() {
   pdfjsLib.GlobalWorkerOptions.workerSrc = "app/static/vendor/worker.js";
 }
 function refresh() {
-  state = JSON.parse(localStorage.getItem(key));
-  me = state.users.find((u) => u.active && String(u.id) === sessionStorage.edu);
+  state = JSON.parse(dataStore.getItem(key));
+  me = state.users.find((u) => u.active && (touring ? u.role === "student" : String(u.id) === sessionStorage.edu));
 }
 function visible() {
   return state.users.filter(
@@ -209,7 +229,7 @@ async function route(url, method, d) {
     get = method === "GET";
   if (k === "auth") {
     if (a === "logout") {
-      delete sessionStorage.edu;
+      if (!touring) delete sessionStorage.edu;
       return { redirect: "login.html" };
     }
     if (a === "register") await account({ ...d, role: "student" });
@@ -227,7 +247,7 @@ async function route(url, method, d) {
     if (me.role === "admin" || (await hash(d.password, me.salt)) !== me.digest)
       fail("Administrator protected or password incorrect.");
     state.users.splice(state.users.indexOf(me), 1);
-    delete sessionStorage.edu;
+    if (!touring) delete sessionStorage.edu;
     return { redirect: "index.html" };
   }
   if (k === "career-catalog") return { careers: state.careers };
